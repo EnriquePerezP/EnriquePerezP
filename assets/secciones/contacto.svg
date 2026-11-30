@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="68" role="img" aria-label="Contacto">
+  <title>Contacto</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+  </style>
+
+  <defs>
+    <pattern id="puntos" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#16302a"/>
+    </pattern>
+    <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3bd7a"/><stop offset="1" stop-color="#d9954f"/>
+    </linearGradient>
+    <linearGradient id="menta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe0b4"/><stop offset="1" stop-color="#b9f3dc"/>
+    </linearGradient>
+    <radialGradient id="brillo">
+      <stop offset="0" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="6" width="100%" height="56" rx="12" fill="#0f211d"/>
+  <rect x="0" y="6" width="100%" height="56" rx="12" fill="url(#puntos)" opacity=".7"/>
+  <rect x="12" y="16" width="36" height="36" rx="9" fill="url(#cobre)"/>
+  <text class="mono" x="30" y="39" font-size="14" font-weight="700" fill="#2b1706" text-anchor="middle">04</text>
+  <text class="sans" x="64" y="42" font-size="21" font-weight="700" fill="#eef4ef">Contacto</text>
+  <line x1="183" y1="34" x2="95.5%" y2="34" stroke="#d9954f" stroke-width="2" opacity=".55"/>
+  <circle cx="183.44" cy="34" r="3.6" fill="#0b1916" stroke="#d9954f" stroke-width="2"/>
+  <circle cx="96.6%" cy="34" r="4.6" fill="#0b1916" stroke="#d9954f" stroke-width="2"/>
+  <svg x="95.5%" y="0" overflow="visible">
+    <text class="mono" x="-8" y="27" font-size="10" fill="#5d7a71" text-anchor="end" letter-spacing="1.5">I/O</text>
+  </svg>
+</svg>
