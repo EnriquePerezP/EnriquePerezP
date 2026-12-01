@@ -1,14 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 60" width="240" height="60" role="img" aria-label="X · Twitter: @enrique_tics">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 222 54" width="222" height="54" role="img" aria-label="X · Twitter: @enrique_tics">
   <title>X · Twitter: @enrique_tics</title>
   <style>
     .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .t-silk { fill: #eef4ef; }
+    .t-muted { fill: #9ca8b4; }
+    .t-dim { fill: #63707d; }
+    .t-cop { fill: #d9954f; }
+    .t-cophi { fill: #f3bd7a; }
+    .t-mint { fill: url(#menta); }
+    .via-hole { fill: #0d1117; }
+    .hairline { stroke: #8b949e; stroke-opacity: .18; }
+    .marca-agua { fill: #8b949e; opacity: .09; }
+    .chip-cop { fill: #d9954f; fill-opacity: .10; stroke: #d9954f; stroke-opacity: .38; }
+    .nodo-base { fill: #8b949e; fill-opacity: .07; stroke: #8b949e; stroke-opacity: .24; }
+    .nodo-hi { fill: #d9954f; fill-opacity: .14; stroke: #d9954f; stroke-opacity: .75; }
+    .only-dark { opacity: 1; }
+    .only-light { opacity: 0; }
+    @media (prefers-color-scheme: light) {
+      .t-silk { fill: #1f2328; }
+      .t-muted { fill: #57606a; }
+      .t-dim { fill: #6e7781; }
+      .t-cop { fill: #a65c18; }
+      .t-cophi { fill: #9a5210; }
+      .t-mint { fill: #147a58; }
+      .via-hole { fill: #ffffff; }
+      .hairline { stroke: #1f2328; stroke-opacity: .12; }
+      .marca-agua { fill: #1f2328; opacity: .06; }
+      .chip-cop { fill: #a65c18; fill-opacity: .08; stroke: #a65c18; stroke-opacity: .32; }
+      .nodo-base { fill: #1f2328; fill-opacity: .04; stroke: #1f2328; stroke-opacity: .18; }
+      .nodo-hi { fill: #d9954f; fill-opacity: .16; stroke: #a65c18; stroke-opacity: .75; }
+      .only-dark { opacity: 0; }
+      .only-light { opacity: 1; }
+    }
   </style>
 
   <defs>
-    <pattern id="puntos" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1a2129"/>
-    </pattern>
     <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f3bd7a"/><stop offset="1" stop-color="#d9954f"/>
     </linearGradient>
@@ -19,10 +46,9 @@
       <stop offset="0" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="1" y="1" width="238" height="58" rx="29" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
-  <circle cx="30" cy="30" r="20" fill="url(#cobre)"/>
-  <path transform="translate(20 20) scale(0.8333333333333334)" d="M17.3 3.5h2.8l-6.1 7 7.2 10h-5.6l-4.4-6.1-5.3 6.1H3.1l6.9-7.9-6.8-9H9l4 5.5 4.3-5.6ZM16.3 18.8h1.6L8.1 5.1H6.4Z" fill="#2b1706"/>
-  <text class="mono" x="62" y="25" font-size="10" fill="#d9954f" letter-spacing="1.8">X · TWITTER</text>
-  <text class="sans" x="62" y="44" font-size="15" font-weight="700" fill="#eef4ef">@enrique_tics</text>
-  <path d="M206 36l10-10m-7 0h7v7" fill="none" stroke="#9ca8b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="27" r="19" fill="url(#cobre)"/>
+  <path transform="translate(14.5 17.5) scale(0.7916666666666666)" d="M17.3 3.5h2.8l-6.1 7 7.2 10h-5.6l-4.4-6.1-5.3 6.1H3.1l6.9-7.9-6.8-9H9l4 5.5 4.3-5.6ZM16.3 18.8h1.6L8.1 5.1H6.4Z" fill="#2b1706"/>
+  <text class="mono t-cop" x="54" y="22" font-size="10" letter-spacing="1.8">X · TWITTER</text>
+  <text class="sans t-silk" x="54" y="41" font-size="15" font-weight="700">@enrique_tics</text>
+  <path d="M196 33l9-9m-6.5 0h6.5v6.5" fill="none" stroke="#d9954f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
 </svg>

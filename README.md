@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="./assets/secciones/sobre-mi.svg" width="100%" height="68" alt="01 · Sobre mí">
+<img src="./assets/secciones/sobre-mi.svg" width="100%" height="52" alt="01 · Sobre mí">
 
 Soy estudiante de **Ingeniería Electrónica** en el **Tecnológico Nacional de México, Instituto Tecnológico de Oaxaca**, con experiencia en desarrollo de software, sistemas embebidos y procesamiento digital de señales.
 
@@ -23,7 +23,7 @@ Me interesa el punto donde se encuentran el hardware y el software: construir so
 
 <br>
 
-<img src="./assets/secciones/areas.svg" width="100%" height="68" alt="02 · Áreas técnicas">
+<img src="./assets/secciones/areas.svg" width="100%" height="52" alt="02 · Áreas técnicas">
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/areas/areas-movil.svg">
@@ -32,7 +32,7 @@ Me interesa el punto donde se encuentran el hardware y el software: construir so
 
 <br>
 
-<img src="./assets/secciones/proyectos.svg" width="100%" height="68" alt="03 · Proyectos destacados">
+<img src="./assets/secciones/proyectos.svg" width="100%" height="52" alt="03 · Proyectos destacados">
 
 <a href="https://github.com/EnriquePerezP/clasificacion-senales-senoidales-cnn-onnx">
   <picture>
@@ -41,8 +41,6 @@ Me interesa el punto donde se encuentran el hardware y el software: construir so
   </picture>
 </a>
 
-<br><br>
-
 <a href="https://github.com/EnriquePerezP/Terralink">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/proyectos/tarjeta-terralink-movil.svg">
@@ -50,21 +48,19 @@ Me interesa el punto donde se encuentran el hardware y el software: construir so
   </picture>
 </a>
 
-<br><br>
-
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/proyectos/tarjeta-enriquetics-movil.svg">
   <img src="./assets/proyectos/tarjeta-enriquetics.svg" width="100%" alt="Extra · Enriquetics 3D · Diseño y prototipado. Componentes, carcasas para dispositivos electrónicos y prototipos funcionales mediante fabricación aditiva. Fusion 360, CAD, impresión 3D.">
 </picture>
 
-<br><br>
+<br>
 
-<img src="./assets/secciones/contacto.svg" width="100%" height="68" alt="04 · Contacto">
+<img src="./assets/secciones/contacto.svg" width="100%" height="52" alt="04 · Contacto">
 
 <p align="center">
-  <a href="https://twitter.com/enrique_tics"><img src="./assets/contacto/x.svg" width="240" height="60" alt="X (Twitter): @enrique_tics"></a>
-  <a href="https://www.linkedin.com/in/%C3%A1ngel-enrique-p%C3%A9rez-p%C3%A9rez-02493121a/"><img src="./assets/contacto/linkedin.svg" width="240" height="60" alt="LinkedIn: Ángel Enrique Pérez Pérez"></a>
-  <a href="https://instagram.com/enrique_tics"><img src="./assets/contacto/instagram.svg" width="240" height="60" alt="Instagram: @enrique_tics"></a>
+  <a href="https://twitter.com/enrique_tics"><img src="./assets/contacto/x.svg" width="222" height="54" alt="X (Twitter): @enrique_tics"></a>
+  <a href="https://www.linkedin.com/in/%C3%A1ngel-enrique-p%C3%A9rez-p%C3%A9rez-02493121a/"><img src="./assets/contacto/linkedin.svg" width="222" height="54" alt="LinkedIn: Ángel Enrique Pérez Pérez"></a>
+  <a href="https://instagram.com/enrique_tics"><img src="./assets/contacto/instagram.svg" width="222" height="54" alt="Instagram: @enrique_tics"></a>
 </p>
 
-<img src="./assets/pie.svg" width="100%" height="96" alt="Hecho en Oaxaca, México">
+<img src="./assets/pie.svg" width="100%" height="76" alt="Hecho en Oaxaca, México">

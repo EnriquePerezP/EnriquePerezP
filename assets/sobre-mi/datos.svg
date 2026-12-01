@@ -1,14 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 112" width="1000" height="112" role="img" aria-label="Formación: Ingeniería Electrónica, TecNM IT Oaxaca · Enfoque: hardware e IA · Residencia: SDR cognitiva · Base: Oaxaca, México">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 86" width="1000" height="86" role="img" aria-label="Formación: Ingeniería Electrónica, TecNM IT Oaxaca · Enfoque: hardware e IA · Residencia: SDR cognitiva · Base: Oaxaca, México">
   <title>Formación: Ingeniería Electrónica, TecNM IT Oaxaca · Enfoque: hardware e IA · Residencia: SDR cognitiva · Base: Oaxaca, México</title>
   <style>
     .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .t-silk { fill: #eef4ef; }
+    .t-muted { fill: #9ca8b4; }
+    .t-dim { fill: #63707d; }
+    .t-cop { fill: #d9954f; }
+    .t-cophi { fill: #f3bd7a; }
+    .t-mint { fill: url(#menta); }
+    .via-hole { fill: #0d1117; }
+    .hairline { stroke: #8b949e; stroke-opacity: .18; }
+    .marca-agua { fill: #8b949e; opacity: .09; }
+    .chip-cop { fill: #d9954f; fill-opacity: .10; stroke: #d9954f; stroke-opacity: .38; }
+    .nodo-base { fill: #8b949e; fill-opacity: .07; stroke: #8b949e; stroke-opacity: .24; }
+    .nodo-hi { fill: #d9954f; fill-opacity: .14; stroke: #d9954f; stroke-opacity: .75; }
+    .only-dark { opacity: 1; }
+    .only-light { opacity: 0; }
+    @media (prefers-color-scheme: light) {
+      .t-silk { fill: #1f2328; }
+      .t-muted { fill: #57606a; }
+      .t-dim { fill: #6e7781; }
+      .t-cop { fill: #a65c18; }
+      .t-cophi { fill: #9a5210; }
+      .t-mint { fill: #147a58; }
+      .via-hole { fill: #ffffff; }
+      .hairline { stroke: #1f2328; stroke-opacity: .12; }
+      .marca-agua { fill: #1f2328; opacity: .06; }
+      .chip-cop { fill: #a65c18; fill-opacity: .08; stroke: #a65c18; stroke-opacity: .32; }
+      .nodo-base { fill: #1f2328; fill-opacity: .04; stroke: #1f2328; stroke-opacity: .18; }
+      .nodo-hi { fill: #d9954f; fill-opacity: .16; stroke: #a65c18; stroke-opacity: .75; }
+      .only-dark { opacity: 0; }
+      .only-light { opacity: 1; }
+    }
   </style>
 
   <defs>
-    <pattern id="puntos" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1a2129"/>
-    </pattern>
     <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f3bd7a"/><stop offset="1" stop-color="#d9954f"/>
     </linearGradient>
@@ -19,40 +46,32 @@
       <stop offset="0" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <g transform="translate(0 0)">
-    <rect x="1" y="1" width="233" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
-    <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></g>
-    <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">FORMACIÓN</text>
-    <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">Ing. Electrónica</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">TecNM · IT Oaxaca</text>
-    <circle cx="217" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
+  <g transform="translate(8 4)">
+    <line x1="0" y1="8" x2="0" y2="70" stroke="#d9954f" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+    <g transform="translate(14 14) scale(0.95)" fill="none" stroke="#d9954f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></g>
+    <text class="mono t-cop" x="44" y="24" font-size="10.5" letter-spacing="2">FORMACIÓN</text>
+    <text class="sans t-silk" x="44" y="47" font-size="16" font-weight="700">Ing. Electrónica</text>
+    <text class="sans t-muted" x="44" y="67" font-size="13">TecNM · IT Oaxaca</text>
   </g>
-  <g transform="translate(255 0)">
-    <rect x="1" y="1" width="233" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
-    <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></g>
-    <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">ENFOQUE</text>
-    <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">Hardware + IA</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">Integración HW / SW</text>
-    <circle cx="217" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
+  <g transform="translate(260 4)">
+    <line x1="0" y1="8" x2="0" y2="70" stroke="#d9954f" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+    <g transform="translate(14 14) scale(0.95)" fill="none" stroke="#d9954f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></g>
+    <text class="mono t-cop" x="44" y="24" font-size="10.5" letter-spacing="2">ENFOQUE</text>
+    <text class="sans t-silk" x="44" y="47" font-size="16" font-weight="700">Hardware + IA</text>
+    <text class="sans t-muted" x="44" y="67" font-size="13">Integración HW / SW</text>
   </g>
-  <g transform="translate(510 0)">
-    <rect x="1" y="1" width="233" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
-    <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v9M8 22h8M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9.5 9.5 0 0 1 13 0"/><circle cx="12" cy="12.5" r="1.4"/></g>
-    <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">RESIDENCIA</text>
-    <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">SDR cognitiva</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">Señales + CNN 1D</text>
-    <circle cx="217" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
+  <g transform="translate(512 4)">
+    <line x1="0" y1="8" x2="0" y2="70" stroke="#d9954f" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+    <g transform="translate(14 14) scale(0.95)" fill="none" stroke="#d9954f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v9M8 22h8M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9.5 9.5 0 0 1 13 0"/><circle cx="12" cy="12.5" r="1.4"/></g>
+    <text class="mono t-cop" x="44" y="24" font-size="10.5" letter-spacing="2">RESIDENCIA</text>
+    <text class="sans t-silk" x="44" y="47" font-size="16" font-weight="700">SDR cognitiva</text>
+    <text class="sans t-muted" x="44" y="67" font-size="13">Señales + CNN 1D</text>
   </g>
-  <g transform="translate(765 0)">
-    <rect x="1" y="1" width="233" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
-    <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g>
-    <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">BASE</text>
-    <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">Oaxaca</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">México</text>
-    <circle cx="217" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
+  <g transform="translate(764 4)">
+    <line x1="0" y1="8" x2="0" y2="70" stroke="#d9954f" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+    <g transform="translate(14 14) scale(0.95)" fill="none" stroke="#d9954f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g>
+    <text class="mono t-cop" x="44" y="24" font-size="10.5" letter-spacing="2">BASE</text>
+    <text class="sans t-silk" x="44" y="47" font-size="16" font-weight="700">Oaxaca</text>
+    <text class="sans t-muted" x="44" y="67" font-size="13">México</text>
   </g>
 </svg>
