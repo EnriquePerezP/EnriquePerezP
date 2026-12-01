@@ -7,7 +7,7 @@
 
   <defs>
     <pattern id="puntos" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#16302a"/>
+      <circle cx="2" cy="2" r="1" fill="#1a2129"/>
     </pattern>
     <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f3bd7a"/><stop offset="1" stop-color="#d9954f"/>
@@ -20,39 +20,39 @@
     </radialGradient>
   </defs>
   <g transform="translate(0 0)">
-    <rect x="1" y="1" width="238" height="110" rx="14" fill="#0f211d" stroke="#21403a" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#132a25" stroke="#d9954f" stroke-opacity=".55"/>
+    <rect x="1" y="1" width="238" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
+    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
     <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></g>
     <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">FORMACIÓN</text>
     <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">Ing. Electrónica</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9db3ab">TecNM · IT Oaxaca</text>
+    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">TecNM · IT Oaxaca</text>
     <circle cx="222" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
   </g>
   <g transform="translate(256 0)">
-    <rect x="1" y="1" width="238" height="110" rx="14" fill="#0f211d" stroke="#21403a" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#132a25" stroke="#d9954f" stroke-opacity=".55"/>
+    <rect x="1" y="1" width="238" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
+    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
     <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></g>
     <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">ENFOQUE</text>
     <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">Hardware + IA</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9db3ab">Integración HW / SW</text>
+    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">Integración HW / SW</text>
     <circle cx="222" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
   </g>
   <g transform="translate(0 126)">
-    <rect x="1" y="1" width="238" height="110" rx="14" fill="#0f211d" stroke="#21403a" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#132a25" stroke="#d9954f" stroke-opacity=".55"/>
+    <rect x="1" y="1" width="238" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
+    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
     <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v9M8 22h8M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9.5 9.5 0 0 1 13 0"/><circle cx="12" cy="12.5" r="1.4"/></g>
     <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">RESIDENCIA</text>
     <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">SDR cognitiva</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9db3ab">Señales + CNN 1D</text>
+    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">Señales + CNN 1D</text>
     <circle cx="222" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
   </g>
   <g transform="translate(256 126)">
-    <rect x="1" y="1" width="238" height="110" rx="14" fill="#0f211d" stroke="#21403a" stroke-width="1.5"/>
-    <rect x="18" y="35" width="42" height="42" rx="11" fill="#132a25" stroke="#d9954f" stroke-opacity=".55"/>
+    <rect x="1" y="1" width="238" height="110" rx="14" fill="#131920" stroke="#2a333d" stroke-width="1.5"/>
+    <rect x="18" y="35" width="42" height="42" rx="11" fill="#1a212a" stroke="#d9954f" stroke-opacity=".55"/>
     <g transform="translate(27 44) scale(1.0)" fill="none" stroke="#f3bd7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g>
     <text class="mono" x="74" y="40" font-size="10.5" fill="#d9954f" letter-spacing="2">BASE</text>
     <text class="sans" x="74" y="64" font-size="15.5" font-weight="700" fill="#eef4ef">Oaxaca</text>
-    <text class="sans" x="74" y="85" font-size="12.5" fill="#9db3ab">México</text>
+    <text class="sans" x="74" y="85" font-size="12.5" fill="#9ca8b4">México</text>
     <circle cx="222" cy="18" r="3" fill="#6fe0b4" opacity=".8"/>
   </g>
 </svg>

@@ -9,20 +9,20 @@ from __future__ import annotations
 from pathlib import Path
 
 # ── Paleta coherente con el sistema PCB del README ────────────────────────
-BG = "#0b1916"
-IDE_BG = "#07120f"
-IDE_BAR = "#0c1d18"
-PANEL = "#0f211d"
-EDGE = "#21403a"
-GRID = "#16302a"
+BG = "#0d1117"
+IDE_BG = "#090d12"
+IDE_BAR = "#11161d"
+PANEL = "#131920"
+EDGE = "#2a333d"
+GRID = "#1a2129"
 COPPER = "#d9954f"
 COPPER_HI = "#f3bd7a"
 TRACE_MASK = "#427868"
 TRACE_PWR = "#366557"
 TIN = "#d4c39a"
 SILK = "#eef4ef"
-MUTED = "#9db3ab"
-DIM = "#58756c"
+MUTED = "#9ca8b4"
+DIM = "#5f6b77"
 MINT = "#6fe0b4"
 LED = "#ffb347"
 
@@ -277,7 +277,7 @@ def panel_codigo(w: float, h: float) -> str:
     <rect x="{w - 138}" y="8.5" width="124" height="20" rx="10" fill="{PANEL}" stroke="{EDGE}"/>
     <text class="mono" x="{w - 76}" y="22" font-size="10.5" fill="{COPPER_HI}" text-anchor="middle">avr-gcc · 16MHz</text>
 
-    <line x1="44" y1="37" x2="44" y2="{h - 32}" stroke="#142b25"/>
+    <line x1="44" y1="37" x2="44" y2="{h - 32}" stroke="#1a2129"/>
 
     <!-- Barra de ejecución paso a paso (Program Counter) -->
     <g transform="translate(0 48)">

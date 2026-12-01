@@ -21,17 +21,17 @@ RAIZ = Path(__file__).resolve().parent.parent
 ASSETS = RAIZ / "assets"
 
 # ── Paleta ────────────────────────────────────────────────────────────────
-BG = "#0b1916"        # máscara de soldadura
-PANEL = "#0f211d"
-PANEL_HI = "#132a25"
-EDGE = "#21403a"
-GRID = "#16302a"
+BG = "#0d1117"        # mismo lienzo que GitHub (modo oscuro)
+PANEL = "#131920"
+PANEL_HI = "#1a212a"
+EDGE = "#2a333d"
+GRID = "#1a2129"
 COPPER = "#d9954f"
 COPPER_HI = "#f3bd7a"
 TIN = "#c9b48a"
 SILK = "#eef4ef"
-MUTED = "#9db3ab"
-DIM = "#5d7a71"
+MUTED = "#9ca8b4"
+DIM = "#5f6b77"
 MINT = "#6fe0b4"
 LED = "#ffb347"
 
@@ -183,8 +183,8 @@ def defs_comunes() -> str:
 
 
 def barreno(cx: float, cy: float) -> str:
-    return (f'<circle cx="{cx}" cy="{cy}" r="8" fill="none" stroke="#3a5c52" stroke-width="2.4"/>'
-            f'<circle cx="{cx}" cy="{cy}" r="4" fill="#050d0b"/>')
+    return (f'<circle cx="{cx}" cy="{cy}" r="8" fill="none" stroke="#3a434e" stroke-width="2.4"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="4" fill="#05070a"/>')
 
 
 def via(cx: float, cy: float, r: float = 4.2) -> str:
@@ -444,16 +444,16 @@ def media_sdr(w: float, h: float, uid: str) -> str:
             ax = bx + bw + 2
             b_svg.append(f'<path d="M{ax:.1f} {by + bh / 2:.1f}h10m-4-4 4 4-4 4" fill="none" stroke="{MINT}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>')
     return f"""
-    <rect width="{w}" height="{h}" fill="#081310"/>
-    <rect x="{sx}" y="{sy}" width="{sw}" height="{sh:.1f}" rx="6" fill="#06100d" stroke="{EDGE}"/>
+    <rect width="{w}" height="{h}" fill="#0a0e13"/>
+    <rect x="{sx}" y="{sy}" width="{sw}" height="{sh:.1f}" rx="6" fill="#070a0e" stroke="{EDGE}"/>
     <g stroke="{GRID}" stroke-width="1">{lineas_grid}</g>
-    <line x1="{sx}" y1="{sy + sh / 2:.1f}" x2="{sx + sw}" y2="{sy + sh / 2:.1f}" stroke="#24453d" stroke-width="1.2"/>
+    <line x1="{sx}" y1="{sy + sh / 2:.1f}" x2="{sx + sw}" y2="{sy + sh / 2:.1f}" stroke="#2a3540" stroke-width="1.2"/>
     <polyline points="{' '.join(pts_ruido)}" fill="none" stroke="{MINT}" stroke-opacity=".45" stroke-width="1.3"/>
     <polyline points="{' '.join(pts_limpia)}" fill="none" stroke="{COPPER_HI}" stroke-width="2" stroke-dasharray="5 4"/>
     <rect class="barrido" style="--d:{sw - 3:.0f}px" x="{sx}" y="{sy}" width="3" height="{sh:.1f}" fill="{MINT}" opacity=".35"/>
     <circle cx="26" cy="18" r="4" fill="#ff6b5b"/><circle cx="40" cy="18" r="4" fill="{LED}"/><circle cx="54" cy="18" r="4" fill="{MINT}"/>
     <text class="mono" x="{w - 18}" y="22" font-size="10" fill="{DIM}" text-anchor="end">detector_onnx.grc</text>
-    <rect x="{sx + 4}" y="{sy + 5}" width="{ancho_mono('x[n] = A·sin(2πfn + φ) + ruido', 10) + 12:.0f}" height="18" rx="4" fill="#06100d" fill-opacity=".85"/>
+    <rect x="{sx + 4}" y="{sy + 5}" width="{ancho_mono('x[n] = A·sin(2πfn + φ) + ruido', 10) + 12:.0f}" height="18" rx="4" fill="#070a0e" fill-opacity=".85"/>
     <text class="mono" x="{sx + 10}" y="{sy + 18}" font-size="10" fill="{MUTED}">x[n] = A·sin(2πfn + φ) + ruido</text>
     <text class="mono" x="{sx + sw - 10}" y="{sy + sh - 10:.1f}" font-size="9.5" fill="{DIM}" text-anchor="end">8 kS/s</text>
     {''.join(b_svg)}"""

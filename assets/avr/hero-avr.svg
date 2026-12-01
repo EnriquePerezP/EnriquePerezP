@@ -3,7 +3,7 @@
   
   <defs>
     <pattern id="puntos" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#16302a"/>
+      <circle cx="2" cy="2" r="1" fill="#1a2129"/>
     </pattern>
     <pattern id="celda-lcd" x="73.1" y="64.5" width="24.5" height="37.3" patternUnits="userSpaceOnUse">
       <path d="M0.00 0.00h3.12v3.12h-3.12zM3.80 0.00h3.12v3.12h-3.12zM7.60 0.00h3.12v3.12h-3.12zM11.40 0.00h3.12v3.12h-3.12zM15.20 0.00h3.12v3.12h-3.12zM0.00 3.80h3.12v3.12h-3.12zM3.80 3.80h3.12v3.12h-3.12zM7.60 3.80h3.12v3.12h-3.12zM11.40 3.80h3.12v3.12h-3.12zM15.20 3.80h3.12v3.12h-3.12zM0.00 7.60h3.12v3.12h-3.12zM3.80 7.60h3.12v3.12h-3.12zM7.60 7.60h3.12v3.12h-3.12zM11.40 7.60h3.12v3.12h-3.12zM15.20 7.60h3.12v3.12h-3.12zM0.00 11.40h3.12v3.12h-3.12zM3.80 11.40h3.12v3.12h-3.12zM7.60 11.40h3.12v3.12h-3.12zM11.40 11.40h3.12v3.12h-3.12zM15.20 11.40h3.12v3.12h-3.12zM0.00 15.20h3.12v3.12h-3.12zM3.80 15.20h3.12v3.12h-3.12zM7.60 15.20h3.12v3.12h-3.12zM11.40 15.20h3.12v3.12h-3.12zM15.20 15.20h3.12v3.12h-3.12zM0.00 19.00h3.12v3.12h-3.12zM3.80 19.00h3.12v3.12h-3.12zM7.60 19.00h3.12v3.12h-3.12zM11.40 19.00h3.12v3.12h-3.12zM15.20 19.00h3.12v3.12h-3.12zM0.00 22.80h3.12v3.12h-3.12zM3.80 22.80h3.12v3.12h-3.12zM7.60 22.80h3.12v3.12h-3.12zM11.40 22.80h3.12v3.12h-3.12zM15.20 22.80h3.12v3.12h-3.12zM0.00 26.60h3.12v3.12h-3.12zM3.80 26.60h3.12v3.12h-3.12zM7.60 26.60h3.12v3.12h-3.12zM11.40 26.60h3.12v3.12h-3.12zM15.20 26.60h3.12v3.12h-3.12z" fill="#4b5c38"/>
@@ -143,15 +143,15 @@
       .pb5-lo, .bus-flow { opacity: 0; }
     }
   </style>
-  <rect width="1000" height="384" rx="20" fill="#0b1916"/>
+  <rect width="1000" height="384" rx="20" fill="#0d1117"/>
   <rect width="1000" height="384" rx="20" fill="url(#puntos)"/>
-  <rect x="1" y="1" width="998" height="382" rx="19" fill="none" stroke="#21403a" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="382" rx="19" fill="none" stroke="#2a333d" stroke-width="2"/>
   <line x1="422" y1="293" x2="452" y2="293" stroke="#d9954f" stroke-width="2" stroke-opacity=".55"/><line class="isp-flow" x1="422" y1="293" x2="452" y2="293" stroke="#6fe0b4" stroke-width="2.4" stroke-dasharray="12 128"/><line x1="422" y1="313" x2="452" y2="313" stroke="#d9954f" stroke-width="2" stroke-opacity=".55"/><line class="isp-flow" x1="422" y1="313" x2="452" y2="313" stroke="#6fe0b4" stroke-width="2.4" stroke-dasharray="12 128"/>
   <g transform="translate(18 20)">
   <g id="panel-firmware">
-    <rect x="0" y="0" width="404" height="344" rx="14" fill="#07120f" stroke="#21403a" stroke-width="1.5"/>
-    <path d="M14 1h376a13 13 0 0 1 13 13v22H1V14A13 13 0 0 1 14 1z" fill="#0c1d18"/>
-    <line x1="1" y1="36" x2="403" y2="36" stroke="#21403a"/>
+    <rect x="0" y="0" width="404" height="344" rx="14" fill="#090d12" stroke="#2a333d" stroke-width="1.5"/>
+    <path d="M14 1h376a13 13 0 0 1 13 13v22H1V14A13 13 0 0 1 14 1z" fill="#11161d"/>
+    <line x1="1" y1="36" x2="403" y2="36" stroke="#2a333d"/>
     <circle cx="18" cy="18.5" r="4.2" fill="#ff6b5b"/>
     <circle cx="32" cy="18.5" r="4.2" fill="#ffb347"/>
     <circle cx="46" cy="18.5" r="4.2" fill="#6fe0b4"/>
@@ -159,10 +159,10 @@
       <path d="M0 0h8l4 4v11H0z"/><path d="M8 0v4h4"/>
     </g>
     <text class="mono" x="80" y="23" font-size="13" font-weight="600" fill="#eef4ef">main.c</text>
-    <rect x="266" y="8.5" width="124" height="20" rx="10" fill="#0f211d" stroke="#21403a"/>
+    <rect x="266" y="8.5" width="124" height="20" rx="10" fill="#131920" stroke="#2a333d"/>
     <text class="mono" x="328" y="22" font-size="10.5" fill="#f3bd7a" text-anchor="middle">avr-gcc · 16MHz</text>
 
-    <line x1="44" y1="37" x2="44" y2="312" stroke="#142b25"/>
+    <line x1="44" y1="37" x2="44" y2="312" stroke="#1a2129"/>
 
     <!-- Barra de ejecución paso a paso (Program Counter) -->
     <g transform="translate(0 48)">
@@ -173,32 +173,32 @@
       </g>
     </g>
 
-    <text class="mono" x="34" y="68" font-size="12.5" fill="#58756c" text-anchor="end">1</text><text class="mono" x="34" y="98" font-size="12.5" fill="#58756c" text-anchor="end">2</text><text class="mono" x="34" y="128" font-size="12.5" fill="#58756c" text-anchor="end">3</text><text class="mono" x="34" y="158" font-size="12.5" fill="#58756c" text-anchor="end">4</text><text class="mono" x="34" y="188" font-size="12.5" fill="#58756c" text-anchor="end">5</text><text class="mono" x="34" y="218" font-size="12.5" fill="#58756c" text-anchor="end">6</text><text class="mono" x="34" y="248" font-size="12.5" fill="#58756c" text-anchor="end">7</text><text class="mono" x="34" y="278" font-size="12.5" fill="#58756c" text-anchor="end">8</text>
+    <text class="mono" x="34" y="68" font-size="12.5" fill="#5f6b77" text-anchor="end">1</text><text class="mono" x="34" y="98" font-size="12.5" fill="#5f6b77" text-anchor="end">2</text><text class="mono" x="34" y="128" font-size="12.5" fill="#5f6b77" text-anchor="end">3</text><text class="mono" x="34" y="158" font-size="12.5" fill="#5f6b77" text-anchor="end">4</text><text class="mono" x="34" y="188" font-size="12.5" fill="#5f6b77" text-anchor="end">5</text><text class="mono" x="34" y="218" font-size="12.5" fill="#5f6b77" text-anchor="end">6</text><text class="mono" x="34" y="248" font-size="12.5" fill="#5f6b77" text-anchor="end">7</text><text class="mono" x="34" y="278" font-size="12.5" fill="#5f6b77" text-anchor="end">8</text>
 
     <g class="mono" font-size="18.5" xml:space="preserve">
       <text x="56" y="68"><tspan fill="#6fe0b4">lcd_init</tspan><tspan fill="#eef4ef">();</tspan></text>
       <text x="56" y="98"><tspan fill="#6fe0b4">lcd_print</tspan><tspan fill="#eef4ef">(</tspan><tspan fill="#f3bd7a">"Hola, mundo"</tspan><tspan fill="#eef4ef">);</tspan></text>
-      <text x="56" y="158"><tspan fill="#c6dcd5">DDRB</tspan><tspan fill="#9db3ab"> |= </tspan><tspan fill="#6fe0b4">_BV</tspan><tspan fill="#eef4ef">(PB5);</tspan></text>
+      <text x="56" y="158"><tspan fill="#c6dcd5">DDRB</tspan><tspan fill="#9ca8b4"> |= </tspan><tspan fill="#6fe0b4">_BV</tspan><tspan fill="#eef4ef">(PB5);</tspan></text>
       <text x="56" y="188"><tspan fill="#f3bd7a">for</tspan><tspan fill="#eef4ef"> (;;) {</tspan></text>
-      <text x="56" y="218"><tspan fill="#c6dcd5">  PORTB</tspan><tspan fill="#9db3ab"> ^= </tspan><tspan fill="#6fe0b4">_BV</tspan><tspan fill="#eef4ef">(PB5);</tspan></text>
+      <text x="56" y="218"><tspan fill="#c6dcd5">  PORTB</tspan><tspan fill="#9ca8b4"> ^= </tspan><tspan fill="#6fe0b4">_BV</tspan><tspan fill="#eef4ef">(PB5);</tspan></text>
       <text x="56" y="248"><tspan fill="#6fe0b4">  _delay_ms</tspan><tspan fill="#eef4ef">(</tspan><tspan fill="#f3bd7a">500</tspan><tspan fill="#eef4ef">);</tspan></text>
       <text x="56" y="278" fill="#eef4ef">}</text>
     </g>
 
     <!-- Barra inferior de estado del depurador -->
-    <path d="M1 312h402v18a13 13 0 0 1-13 13H14A13 13 0 0 1 1 330z" fill="#0c1d18"/>
-    <line x1="1" y1="312" x2="403" y2="312" stroke="#21403a"/>
+    <path d="M1 312h402v18a13 13 0 0 1-13 13H14A13 13 0 0 1 1 330z" fill="#11161d"/>
+    <line x1="1" y1="312" x2="403" y2="312" stroke="#2a333d"/>
     <circle cx="18" cy="328" r="3.5" fill="#6fe0b4"/>
-    <text class="mono" x="28" y="332" font-size="10.5" fill="#9db3ab">ATmega328P · RUN</text>
+    <text class="mono" x="28" y="332" font-size="10.5" fill="#9ca8b4">ATmega328P · RUN</text>
     <g class="pb5-hi">
       <rect x="310" y="318" width="80" height="19" rx="9.5" fill="#33230f" stroke="#d9954f"/>
       <circle cx="323" cy="327.5" r="3.2" fill="#ffb347"/>
       <text class="mono" x="356" y="331" font-size="10" font-weight="700" fill="#f3bd7a" text-anchor="middle">PB5 HIGH</text>
     </g>
     <g class="pb5-lo" opacity="0">
-      <rect x="310" y="318" width="80" height="19" rx="9.5" fill="#0f211d" stroke="#21403a"/>
-      <circle cx="323" cy="327.5" r="3.2" fill="#58756c"/>
-      <text class="mono" x="356" y="331" font-size="10" fill="#9db3ab" text-anchor="middle">PB5 LOW</text>
+      <rect x="310" y="318" width="80" height="19" rx="9.5" fill="#131920" stroke="#2a333d"/>
+      <circle cx="323" cy="327.5" r="3.2" fill="#5f6b77"/>
+      <text class="mono" x="356" y="331" font-size="10" fill="#9ca8b4" text-anchor="middle">PB5 LOW</text>
     </g>
   </g></g>
   <g transform="translate(450 22)">
@@ -282,7 +282,7 @@
     <path d="M193 213h77l5 5v75" fill="none" stroke="#45554f" stroke-width=".9"/>
     <circle cx="197" cy="221" r="3.2" fill="#778981"/>
     <text class="mono" x="232" y="253" font-size="12.8" font-weight="700" fill="#eef4ef" text-anchor="middle">ATmega328P</text>
-    <text class="mono" x="232" y="270" font-size="10" fill="#9db3ab" text-anchor="middle">AVR · 8-BIT</text>
+    <text class="mono" x="232" y="270" font-size="10" fill="#9ca8b4" text-anchor="middle">AVR · 8-BIT</text>
 
     <!-- Pasivos C1, C2, R2, R1 -->
     <rect x="311.0" y="235.5" width="22.0" height="11.0" rx="2" fill="#183b31"/><rect x="312.0" y="236.5" width="4.4" height="9.0" rx="1" fill="url(#pin-metal)"/><rect x="327.6" y="236.5" width="4.4" height="9.0" rx="1" fill="url(#pin-metal)"/><rect x="315.8" y="237.0" width="12.4" height="8.0" rx="1" fill="#a99868"/>
