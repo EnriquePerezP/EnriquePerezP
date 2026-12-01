@@ -16,11 +16,6 @@ Soy estudiante de **Ingeniería Electrónica** en el **Tecnológico Nacional de 
 
 Me interesa el punto donde se encuentran el hardware y el software: construir soluciones que integren **inteligencia artificial**, **sistemas de comunicación** y **automatización**, desde la placa hasta el modelo.
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/sobre-mi/datos-movil.svg">
-  <img src="./assets/sobre-mi/datos.svg" width="100%" alt="Formación: Ingeniería Electrónica, TecNM IT Oaxaca · Enfoque: hardware e IA · Residencia: SDR cognitiva · Base: Oaxaca, México">
-</picture>
-
 <br>
 
 <img src="./assets/secciones/areas.svg" width="100%" height="52" alt="02 · Áreas técnicas">

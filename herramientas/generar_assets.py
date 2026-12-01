@@ -310,37 +310,6 @@ def seccion(archivo: str, numero: str, titulo: str, red: str) -> None:
     guardar(f"secciones/{archivo}.svg", svg(0, 52, cuerpo, titulo, dims=("100%", "52")))
 
 
-# ── Datos rápidos (franja limpia sin cajas) ───────────────────────────────
-DATOS = [
-    ("birrete", "FORMACIÓN", "Ing. Electrónica", "TecNM · IT Oaxaca"),
-    ("objetivo", "ENFOQUE", "Hardware + IA", "Integración HW / SW"),
-    ("antena", "RESIDENCIA", "SDR cognitiva", "Señales + CNN 1D"),
-    ("pin", "BASE", "Oaxaca", "México"),
-]
-
-
-def item_dato(x: float, y: float, dato: tuple[str, str, str, str]) -> str:
-    ic, etq, valor, sub = dato
-    return f"""
-  <g transform="translate({x} {y})">
-    <line x1="0" y1="8" x2="0" y2="70" stroke="{COPPER}" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
-    {icono(ic, 14, 14, COPPER, 0.95, 1.8)}
-    <text class="mono t-cop" x="44" y="24" font-size="10.5" letter-spacing="2">{t(etq)}</text>
-    <text class="sans t-silk" x="44" y="47" font-size="16" font-weight="700">{t(valor)}</text>
-    <text class="sans t-muted" x="44" y="67" font-size="13">{t(sub)}</text>
-  </g>"""
-
-
-def datos() -> None:
-    etiqueta = "Formación: Ingeniería Electrónica, TecNM IT Oaxaca · Enfoque: hardware e IA · Residencia: SDR cognitiva · Base: Oaxaca, México"
-    cuerpo = defs_comunes() + "".join(item_dato(8 + i * 252, 4, d) for i, d in enumerate(DATOS))
-    guardar("sobre-mi/datos.svg", svg(1000, 86, cuerpo, etiqueta))
-
-    cuerpo_m = defs_comunes() + "".join(
-        item_dato(8 + (i % 2) * 248, 4 + (i // 2) * 92, d) for i, d in enumerate(DATOS))
-    guardar("sobre-mi/datos-movil.svg", svg(500, 182, cuerpo_m, etiqueta))
-
-
 # ── Áreas técnicas (cuadrícula abierta sin marcos) ────────────────────────
 AREAS = [
     ("software", "#6fe0b4", "0x01 · SW", "Software Development",
@@ -621,7 +590,6 @@ def main() -> None:
     seccion("areas", "02", "Áreas técnicas", "STACK")
     seccion("proyectos", "03", "Proyectos destacados", "BUILD")
     seccion("contacto", "04", "Contacto", "I/O")
-    datos()
     areas()
     proyectos()
     contacto()
