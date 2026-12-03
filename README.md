@@ -12,10 +12,15 @@
 
 <img src="./assets/secciones/sobre-mi.svg" width="100%" height="52" alt="01 · Sobre mí">
 
-Soy estudiante de **Ingeniería Electrónica** en el **Tecnológico Nacional de México, Instituto Tecnológico de Oaxaca**, con experiencia en desarrollo de software, sistemas embebidos y procesamiento digital de señales.
+Soy estudiante de Ingeniería Electrónica en el Tecnológico Nacional de México, Instituto Tecnológico de Oaxaca, apasionado por la electrónica, la programación y las posibilidades que surgen al combinar ambas disciplinas.
 
-Me interesa el punto donde se encuentran el hardware y el software: construir soluciones que integren **inteligencia artificial**, **sistemas de comunicación** y **automatización**, desde la placa hasta el modelo.
+Disfruto transformar ideas en realidad, desde los primeros trazos de un diseño hasta el momento en que un sistema cobra vida. Me apasiona participar en cada etapa del desarrollo: el diseño electrónico, la construcción de prototipos, la programación, la integración de hardware y software y, finalmente, la implementación de una solución funcional.
 
+Cuento con experiencia en desarrollo de software, tecnologías web, sistemas embebidos e Internet de las Cosas (IoT). Actualmente, exploro nuevos desafíos en el procesamiento digital de señales y la inteligencia artificial, orientando mi trabajo hacia la integración de sistemas inteligentes y tecnologías de comunicación.
+
+Creo en la curiosidad que nos impulsa a descubrir, en el conocimiento que nos permite crear y en la pasión que nos motiva a seguir construyendo.
+
+Para mí, la tecnología no se trata únicamente de hacer que las cosas funcionen, sino de comprender cómo funcionan, cuestionar cómo podrían mejorar y tener la capacidad de construir algo que antes solo existía como una idea.
 <br>
 
 <img src="./assets/secciones/areas.svg" width="100%" height="52" alt="02 · Áreas técnicas">
