@@ -46,10 +46,9 @@
       <stop offset="0" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="4" y="13" width="5" height="28" rx="2.5" fill="url(#cobre)"/>
-  <text class="sans t-silk" x="20" y="35" font-size="22" font-weight="700">Proyectos destacados</text>
-  <line x1="295" y1="27" x2="98.4%" y2="27" stroke="#d9954f" stroke-width="1.8" opacity=".55"/>
-  <circle class="via-hole" cx="295.2" cy="27" r="3.5" stroke="#d9954f" stroke-width="2"/>
+  <text class="sans t-silk" x="4" y="35" font-size="22" font-weight="700">Proyectos destacados</text>
+  <line x1="279" y1="27" x2="98.4%" y2="27" stroke="#d9954f" stroke-width="1.8" opacity=".55"/>
+  <circle class="via-hole" cx="279.2" cy="27" r="3.5" stroke="#d9954f" stroke-width="2"/>
   <circle class="via-hole" cx="98.8%" cy="27" r="4.4" stroke="#d9954f" stroke-width="2"/>
   <svg x="98.2%" y="0" overflow="visible">
     <text class="mono t-dim" x="-8" y="20" font-size="10" text-anchor="end" letter-spacing="1.5">BUILD</text>

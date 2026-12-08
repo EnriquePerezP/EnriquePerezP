@@ -295,11 +295,10 @@ def encabezado() -> None:
 
 # ── Títulos de sección (abiertos, sin barra ni marco) ─────────────────────
 def seccion(archivo: str, titulo: str, red: str) -> None:
-    fin_titulo = 22 + ancho_sans(titulo, 22, True)
+    fin_titulo = 6 + ancho_sans(titulo, 22, True)
     x1 = fin_titulo + 18
     cuerpo = f"""{defs_comunes()}
-  <rect x="4" y="13" width="5" height="28" rx="2.5" fill="url(#cobre)"/>
-  <text class="sans t-silk" x="20" y="35" font-size="22" font-weight="700">{t(titulo)}</text>
+  <text class="sans t-silk" x="4" y="35" font-size="22" font-weight="700">{t(titulo)}</text>
   <line x1="{x1:.0f}" y1="27" x2="98.4%" y2="27" stroke="{COPPER}" stroke-width="1.8" opacity=".55"/>
   {via(x1, 27, 3.5)}
   <circle class="via-hole" cx="98.8%" cy="27" r="4.4" stroke="{COPPER}" stroke-width="2"/>
