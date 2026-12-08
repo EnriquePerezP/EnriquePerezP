@@ -305,7 +305,7 @@ def seccion(archivo: str, titulo: str, red: str) -> None:
   <svg x="98.2%" y="0" overflow="visible">
     <text class="mono t-dim" x="-8" y="20" font-size="10" text-anchor="end" letter-spacing="1.5">{red}</text>
   </svg>"""
-    guardar(f"secciones/{archivo}.svg", svg(0, 52, cuerpo, titulo, dims=("100%", "52")))
+    guardar(f"titulos/{archivo}.svg", svg(0, 52, cuerpo, titulo, dims=("100%", "52")))
 
 
 # ── Áreas técnicas (cuadrícula abierta sin marcos) ────────────────────────

@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="./assets/secciones/sobre-mi.svg" width="100%" height="52" alt="Sobre mí">
+<img src="./assets/titulos/sobre-mi.svg" width="100%" height="52" alt="Sobre mí">
 
 Soy estudiante de Ingeniería Electrónica en el Tecnológico Nacional de México, Instituto Tecnológico de Oaxaca, apasionado por la electrónica, la programación y las posibilidades que surgen al combinar ambas disciplinas.
 
@@ -23,7 +23,7 @@ Creo en la curiosidad que nos impulsa a descubrir, en el conocimiento que nos pe
 Para mí, la tecnología no se trata únicamente de hacer que las cosas funcionen, sino de comprender cómo funcionan, cuestionar cómo podrían mejorar y tener la capacidad de construir algo que antes solo existía como una idea.
 <br>
 
-<img src="./assets/secciones/areas.svg" width="100%" height="52" alt="Áreas técnicas">
+<img src="./assets/titulos/areas.svg" width="100%" height="52" alt="Áreas técnicas">
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/areas/areas-movil.svg">
@@ -32,7 +32,7 @@ Para mí, la tecnología no se trata únicamente de hacer que las cosas funcione
 
 <br>
 
-<img src="./assets/secciones/proyectos.svg" width="100%" height="52" alt="Proyectos destacados">
+<img src="./assets/titulos/proyectos.svg" width="100%" height="52" alt="Proyectos destacados">
 
 <a href="https://github.com/EnriquePerezP/clasificacion-senales-senoidales-cnn-onnx">
   <picture>
@@ -55,7 +55,7 @@ Para mí, la tecnología no se trata únicamente de hacer que las cosas funcione
 
 <br>
 
-<img src="./assets/secciones/contacto.svg" width="100%" height="52" alt="Contacto">
+<img src="./assets/titulos/contacto.svg" width="100%" height="52" alt="Contacto">
 
 <p align="center">
   <a href="https://twitter.com/enrique_tics"><img src="./assets/contacto/x.svg" width="222" height="54" alt="X (Twitter): @enrique_tics"></a>
