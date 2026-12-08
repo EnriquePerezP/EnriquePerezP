@@ -97,6 +97,8 @@ ICONOS = {
     "objetivo": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
     "antena": '<path d="M12 13v9M8 22h8M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9.5 9.5 0 0 1 13 0"/><circle cx="12" cy="12.5" r="1.4"/>',
     "pin": '<path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
+    "usuario": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
+    "capas": '<path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/>',
     "x": None,
     "linkedin": '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="7.75" cy="8" r=".7"/>'
                 '<path d="M7.75 11.5v5m4-5v5m0-3.5a2.25 2.25 0 0 1 4.5 0v3.5"/>',
@@ -293,19 +295,29 @@ def encabezado() -> None:
     guardar("encabezado-movil.svg", svg(500, 382, cuerpo_m, etiqueta, MOVIMIENTO))
 
 
-# ── Títulos de sección (abiertos, sin barra ni marco) ─────────────────────
-def seccion(archivo: str, titulo: str, red: str) -> None:
-    fin_titulo = 6 + ancho_sans(titulo, 22, True)
-    x1 = fin_titulo + 18
+# ── Títulos de sección (insignia cobre + pista de PCB animada) ────────────
+def seccion(archivo: str, titulo: str, red: str, ic: str) -> None:
+    alto = 76
+    cy = 38                      # centro de la insignia
+    tx = 70                      # inicio del texto
+    yl = 47                      # altura de la pista (centro óptico del título)
+    fin_titulo = tx + max(ancho_sans(titulo, 25, True) * 0.9, ancho_mono(f"// {red}", 10.5, 2.2))
+    x1 = fin_titulo + 14
     cuerpo = f"""{defs_comunes()}
-  <text class="sans t-silk" x="4" y="35" font-size="22" font-weight="700">{t(titulo)}</text>
-  <line x1="{x1:.0f}" y1="27" x2="98.4%" y2="27" stroke="{COPPER}" stroke-width="1.8" opacity=".55"/>
-  {via(x1, 27, 3.5)}
-  <circle class="via-hole" cx="98.8%" cy="27" r="4.4" stroke="{COPPER}" stroke-width="2"/>
-  <svg x="98.2%" y="0" overflow="visible">
-    <text class="mono t-dim" x="-8" y="20" font-size="10" text-anchor="end" letter-spacing="1.5">{red}</text>
+  <circle cx="30" cy="{cy}" r="27" fill="none" stroke="{COPPER}" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="30" cy="{cy}" r="21" fill="url(#cobre)"/>
+  {icono(ic, 30 - 10.8, cy - 10.8, "#2b1706", 0.9, 2.1)}
+  <text class="mono t-cop" x="{tx}" y="28" font-size="10.5" letter-spacing="2.2">// {t(red)}</text>
+  <text class="sans t-silk" x="{tx - 1}" y="56" font-size="25" font-weight="700">{t(titulo)}</text>
+  <line x1="{x1:.0f}" y1="{yl}" x2="98.8%" y2="{yl}" stroke="{COPPER}" stroke-width="1.8" opacity=".55"/>
+  <line class="pulso" x1="{x1:.0f}" y1="{yl}" x2="98.8%" y2="{yl}" stroke="{MINT}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="22 618"/>
+  {via(x1, yl, 3.5)}
+  <circle class="via-hole" cx="98.8%" cy="{yl}" r="4.4" stroke="{COPPER}" stroke-width="2"/>
+  <svg x="98.8%" y="0" overflow="visible">
+    <circle cx="-24" cy="{yl}" r="9" fill="url(#brillo)" opacity=".55" class="led"/>
+    <circle cx="-24" cy="{yl}" r="3.2" fill="{LED}" class="led"/>
   </svg>"""
-    guardar(f"titulos/{archivo}.svg", svg(0, 52, cuerpo, titulo, dims=("100%", "52")))
+    guardar(f"secciones-principales/{archivo}.svg", svg(0, alto, cuerpo, titulo, MOVIMIENTO, dims=("100%", str(alto))))
 
 
 # ── Áreas técnicas (cuadrícula abierta sin marcos) ────────────────────────
@@ -582,10 +594,10 @@ def main() -> None:
     print("Generando recursos SVG sin marcos…")
     encabezado()
     generar_hero_avr(ASSETS)
-    seccion("sobre-mi", "Sobre mí", "WHOAMI")
-    seccion("areas", "Áreas técnicas", "STACK")
-    seccion("proyectos", "Proyectos destacados", "BUILD")
-    seccion("contacto", "Contacto", "I/O")
+    seccion("sobre-mi", "Sobre mí", "WHOAMI", "usuario")
+    seccion("areas", "Áreas técnicas", "STACK", "embebidos")
+    seccion("proyectos", "Proyectos destacados", "BUILD", "capas")
+    seccion("contacto", "Contacto", "I/O", "antena")
     areas()
     proyectos()
     contacto()
