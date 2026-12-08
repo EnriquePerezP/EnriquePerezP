@@ -294,13 +294,12 @@ def encabezado() -> None:
 
 
 # ── Títulos de sección (abiertos, sin barra ni marco) ─────────────────────
-def seccion(archivo: str, numero: str, titulo: str, red: str) -> None:
-    fin_titulo = 54 + ancho_sans(titulo, 22, True)
+def seccion(archivo: str, titulo: str, red: str) -> None:
+    fin_titulo = 22 + ancho_sans(titulo, 22, True)
     x1 = fin_titulo + 18
     cuerpo = f"""{defs_comunes()}
-  <rect x="4" y="10" width="34" height="34" rx="8" fill="url(#cobre)"/>
-  <text class="mono" x="21" y="32" font-size="13.5" font-weight="700" fill="#2b1706" text-anchor="middle">{numero}</text>
-  <text class="sans t-silk" x="52" y="35" font-size="22" font-weight="700">{t(titulo)}</text>
+  <rect x="4" y="13" width="5" height="28" rx="2.5" fill="url(#cobre)"/>
+  <text class="sans t-silk" x="20" y="35" font-size="22" font-weight="700">{t(titulo)}</text>
   <line x1="{x1:.0f}" y1="27" x2="98.4%" y2="27" stroke="{COPPER}" stroke-width="1.8" opacity=".55"/>
   {via(x1, 27, 3.5)}
   <circle class="via-hole" cx="98.8%" cy="27" r="4.4" stroke="{COPPER}" stroke-width="2"/>
@@ -312,22 +311,22 @@ def seccion(archivo: str, numero: str, titulo: str, red: str) -> None:
 
 # ── Áreas técnicas (cuadrícula abierta sin marcos) ────────────────────────
 AREAS = [
-    ("software", "#6fe0b4", "0x01 · SW", "Software Development",
+    ("software", "#6fe0b4", "SW", "Software Development",
      "Lógica, herramientas y servicios que conectan el hardware con el usuario.",
      ["Python", "C/C++", "JavaScript", "Node.js", "Git", "GitHub"]),
-    ("embebidos", "#f0a35e", "0x02 · MCU", "Embedded Systems",
+    ("embebidos", "#f0a35e", "MCU", "Embedded Systems",
      "Firmware y control de periféricos en microcontroladores y SBC.",
      ["ESP32", "Raspberry Pi", "AVR", "Arduino", "Periféricos"]),
-    ("ia", "#b49cff", "0x03 · AI", "Artificial Intelligence",
+    ("ia", "#b49cff", "AI", "Artificial Intelligence",
      "Entrenamiento de modelos e inferencia integrada en sistemas reales.",
      ["PyTorch", "CNN 1D", "ONNX Runtime", "Entrenamiento", "Inferencia"]),
-    ("senales", "#62c6ff", "0x04 · RF", "Signal Processing & RF",
+    ("senales", "#62c6ff", "RF", "Signal Processing & RF",
      "Procesamiento digital de señales y comunicación inalámbrica.",
      ["GNU Radio", "SDR", "HackRF One", "LoRa", "Wi-Fi", "DSP"]),
-    ("plc", "#ff8b6b", "0x05 · PLC", "Industrial Automation",
+    ("plc", "#ff8b6b", "PLC", "Industrial Automation",
      "Programación de PLC y lógica de control para procesos industriales.",
      ["PLC", "Allen-Bradley", "Siemens", "Ladder", "Control"]),
-    ("cad", "#c6e46a", "0x06 · CAD", "CAD & 3D Printing",
+    ("cad", "#c6e46a", "CAD", "CAD & 3D Printing",
      "Carcasas, componentes y prototipos funcionales impresos en 3D.",
      ["Fusion 360", "Prototipado", "Carcasas", "Fabricación aditiva"]),
 ]
@@ -508,7 +507,7 @@ def contenido_proyecto(p: dict, x0: float, y0: float, ancho: float, k: float) ->
                 f'<text class="mono" x="{x0 + pw / 2:.1f}" y="{py + ph * 0.72:.1f}" font-size="{10.5 * k:.1f}" font-weight="700" fill="#2b1706" text-anchor="middle" letter-spacing="1.5">EXTRA</text>'
                 f'<text class="mono t-cop" x="{x0 + pw + 10 * k:.1f}" y="{y0:.1f}" font-size="{11.5 * k:.1f}" letter-spacing="2">{t(p["etiqueta"])}</text>')
     else:
-        ceja = f'<text class="mono t-cop" x="{x0}" y="{y0:.1f}" font-size="{11.5 * k:.1f}" letter-spacing="2">PROYECTO {p["num"]} · {t(p["etiqueta"])}</text>'
+        ceja = f'<text class="mono t-cop" x="{x0}" y="{y0:.1f}" font-size="{11.5 * k:.1f}" letter-spacing="2">{t(p["etiqueta"])}</text>'
     s = [ceja,
          f'<text class="sans t-silk" x="{x0 - 1}" y="{y0 + 42 * k:.1f}" font-size="{30 * k:.1f}" font-weight="700">{t(p["titulo"])}</text>']
     y = y0 + 76 * k
@@ -532,7 +531,6 @@ def proyectos() -> None:
         linea_inf = f'<line class="hairline" x1="8" y1="{h - 2:.1f}" x2="992" y2="{h - 2:.1f}"/>' if p["divisor"] else ""
         cuerpo = f"""{defs_comunes()}
   <g transform="translate(8 {(h - mh) / 2:.1f})">{p["media"](mw, mh)}</g>
-  <text class="mono marca-agua" x="988" y="{h - 18:.1f}" font-size="68" font-weight="700" text-anchor="end">{p["num"]}</text>
   {contenido}
   {linea_inf}"""
         guardar(f"proyectos/tarjeta-{p['archivo']}.svg", svg(1000, h, cuerpo, etiqueta, MOVIMIENTO))
@@ -543,7 +541,6 @@ def proyectos() -> None:
         linea_inf_m = f'<line class="hairline" x1="12" y1="{h_m - 2:.1f}" x2="488" y2="{h_m - 2:.1f}"/>' if p["divisor"] else ""
         cuerpo_m = f"""{defs_comunes()}
   <g transform="translate(12 6)">{p["media"](mw, mh)}</g>
-  <text class="mono marca-agua" x="486" y="{h_m - 16:.1f}" font-size="58" font-weight="700" text-anchor="end">{p["num"]}</text>
   {contenido_m}
   {linea_inf_m}"""
         guardar(f"proyectos/tarjeta-{p['archivo']}-movil.svg", svg(500, h_m, cuerpo_m, etiqueta, MOVIMIENTO))
@@ -586,10 +583,10 @@ def main() -> None:
     print("Generando recursos SVG sin marcos…")
     encabezado()
     generar_hero_avr(ASSETS)
-    seccion("sobre-mi", "01", "Sobre mí", "WHOAMI")
-    seccion("areas", "02", "Áreas técnicas", "STACK")
-    seccion("proyectos", "03", "Proyectos destacados", "BUILD")
-    seccion("contacto", "04", "Contacto", "I/O")
+    seccion("sobre-mi", "Sobre mí", "WHOAMI")
+    seccion("areas", "Áreas técnicas", "STACK")
+    seccion("proyectos", "Proyectos destacados", "BUILD")
+    seccion("contacto", "Contacto", "I/O")
     areas()
     proyectos()
     contacto()

@@ -46,11 +46,10 @@
       <stop offset="0" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect x="4" y="10" width="34" height="34" rx="8" fill="url(#cobre)"/>
-  <text class="mono" x="21" y="32" font-size="13.5" font-weight="700" fill="#2b1706" text-anchor="middle">04</text>
-  <text class="sans t-silk" x="52" y="35" font-size="22" font-weight="700">Contacto</text>
-  <line x1="174" y1="27" x2="98.4%" y2="27" stroke="#d9954f" stroke-width="1.8" opacity=".55"/>
-  <circle class="via-hole" cx="174.07999999999998" cy="27" r="3.5" stroke="#d9954f" stroke-width="2"/>
+  <rect x="4" y="13" width="5" height="28" rx="2.5" fill="url(#cobre)"/>
+  <text class="sans t-silk" x="20" y="35" font-size="22" font-weight="700">Contacto</text>
+  <line x1="142" y1="27" x2="98.4%" y2="27" stroke="#d9954f" stroke-width="1.8" opacity=".55"/>
+  <circle class="via-hole" cx="142.07999999999998" cy="27" r="3.5" stroke="#d9954f" stroke-width="2"/>
   <circle class="via-hole" cx="98.8%" cy="27" r="4.4" stroke="#d9954f" stroke-width="2"/>
   <svg x="98.2%" y="0" overflow="visible">
     <text class="mono t-dim" x="-8" y="20" font-size="10" text-anchor="end" letter-spacing="1.5">I/O</text>
